@@ -1,0 +1,8 @@
+{
+  "name": "Remix SG Line Billing — Singapore Number Order \u0026 Payment Portal",
+  "description": "Order summary, partial payment ledger, 48-hour activation tracker, and remaining balance settlement for a Singapore virtual number.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
