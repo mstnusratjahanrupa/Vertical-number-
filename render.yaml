@@ -2,7 +2,7 @@ services:
   - type: web
     name: krispcall-sg-billing
     runtime: static
-    buildCommand: npm install && npm run build && node scripts/configure-render-og.mjs
+    buildCommand: npm install --legacy-peer-deps && npm run build && node scripts/configure-render-og.mjs
     staticPublishPath: ./dist
     routes:
       - type: rewrite
